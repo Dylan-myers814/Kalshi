@@ -1,0 +1,27 @@
+# Environment and secrets
+.env
+*.key
+KalshiAPI.txt
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+.cursor/
+*.swp
+*.swo
+.Rhistory
+
+# Generated analysis artifacts and large data snapshots
+*_markets.jsonl
+*_checkpoint.json
+99_odds_*.csv
+*checkpoint*.csv
+live_settled_markets.csv
+live_settled_markets.xlsx
